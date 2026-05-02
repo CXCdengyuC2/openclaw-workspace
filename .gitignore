@@ -1,0 +1,12 @@
+# OpenClaw
+state/
+.openclaw/*.json
+.openclaw/devices/
+.openclaw/identity/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
